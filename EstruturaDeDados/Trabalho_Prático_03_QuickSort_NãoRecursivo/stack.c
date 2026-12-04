@@ -29,3 +29,12 @@ int isFull(t_stack *stack){
 int isEmpty(t_stack *stack){
     return stack->top == 0;
 }
+
+int empilhar(t_stack *stack, int valor){
+    if(isFull(stack)){
+        return 0;
+    }
+    stack->data[stack->top] = valor;
+    stack->top++;
+    return 1;
+}
