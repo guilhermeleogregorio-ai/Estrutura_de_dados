@@ -22,3 +22,10 @@ void destroyStack(t_stack *stack){
     free(stack);
 }
 
+int isFull(t_stack *stack){
+    return stack->top == stack->capacity;
+}
+
+int isEmpty(t_stack *stack){
+    return stack->top == 0;
+}
