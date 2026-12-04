@@ -38,3 +38,12 @@ int empilhar(t_stack *stack, int valor){
     stack->top++;
     return 1;
 }
+
+int desempilhar(t_stack *stack, int *valor){
+    id(isEmpty(stack)){
+        return 0;
+    }
+    stack->top--;
+    *valor = stack->data[stack->top];
+    return 1;
+}
