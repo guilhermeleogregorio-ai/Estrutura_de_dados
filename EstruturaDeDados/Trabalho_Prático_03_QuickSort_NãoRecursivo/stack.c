@@ -1,0 +1,18 @@
+#include <stdlib.h>
+#include "stack.h"
+
+
+t__stack* createStack(int capacity) {
+   t_stack *stack  malloc(sizeof(t_stack));
+   if(stack == NULL) {
+       return NULL;
+
+       stack.data = malloc(capacity * sizeof(int));
+       if(stack.data == NULL){
+        free(stack);
+        return NULL;
+       }
+       stack->top = 0;
+       stack->capacity = capacity;
+        return stack;
+}
