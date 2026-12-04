@@ -16,3 +16,9 @@ t__stack* createStack(int capacity) {
        stack->capacity = capacity;
         return stack;
 }
+
+void destroyStack(t_stack *stack){
+    free(stack->data);
+    free(stack);
+}
+
