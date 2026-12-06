@@ -9,3 +9,18 @@ void trocar(int *a, int *b) {
     *b = temp;
 }
 
+int particionar(int *vetor , int inicio, int fim){
+    int meio = (inicio + fim) / 2;
+    trocar(&vetor[meio], &vetor[fim]);
+
+    int pivot = vetor[fim];
+    int i = inicio;
+    for (int j = inicio; j < fim; j++) {
+        if (vetor[j] <= pivot) {
+            trocar(&vetor[i], &vetor[j]);
+            i++;
+        }
+    }
+    trocar(&vetor[i], &vetor[fim]);
+    return i;
+}
