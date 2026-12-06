@@ -2,13 +2,13 @@
 #include "stack.h"
 
 
-t__stack* createStack(int capacity) {
-   t_stack *stack  malloc(sizeof(t_stack));
+t_stack* createStack(int capacity) {
+   t_stack *stack = malloc(sizeof(t_stack));
    if(stack == NULL) {
        return NULL;
-
-       stack.data = malloc(capacity * sizeof(int));
-       if(stack.data == NULL){
+   }
+       stack->data = malloc(capacity * sizeof(int));
+       if(stack->data == NULL){
         free(stack);
         return NULL;
        }
@@ -40,7 +40,7 @@ int empilhar(t_stack *stack, int valor){
 }
 
 int desempilhar(t_stack *stack, int *valor){
-    id(isEmpty(stack)){
+    if(isEmpty(stack)){
         return 0;
     }
     stack->top--;

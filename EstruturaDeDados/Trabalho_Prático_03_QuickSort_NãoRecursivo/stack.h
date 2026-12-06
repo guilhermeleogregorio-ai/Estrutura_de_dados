@@ -5,7 +5,7 @@ typedef struct Stack {
     int *data;
     int top;
     int capacity;
-} t_ stack;
+} t_stack;
 
 t_stack* createStack(int capacity);
 void destroyStack(t_stack* stack);
